@@ -1,4 +1,6 @@
-# UI Animation
+# Notch Tab Bar
+
+**[Live demo](https://notch-tab-bar.vercel.app)**
 
 An animated bottom navigation bar. The white bar carves a notch that slides to
 whichever tab you select, and the active icon lifts up out of the notch.
